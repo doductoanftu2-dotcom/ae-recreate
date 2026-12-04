@@ -5,6 +5,12 @@
 Give Claude a short video you admire. Claude measures it frame by frame, writes down every layer and
 keyframe, and rebuilds it as an After Effects project you can open, take apart and practise on.
 
+![Left: the reference video. Right: the same scene rebuilt in After Effects.](docs/demo.gif)
+
+*One 4.8-second scene of the author's own video, rebuilt with this skill. Text, lines and all motion
+are rebuilt as editable layers. The background, the three avatars and the white card are stills cut
+from the reference, and the soft blur on fades is not rebuilt.*
+
 ## What you need
 
 - **Claude that can run commands on your computer**: Claude Code, or the Code tab of the Claude
@@ -63,6 +69,10 @@ Anthropic.
 
 Bạn đưa cho Claude một video ngắn mà bạn thích. Claude đo từng frame, ghi lại mọi layer và keyframe,
 rồi dựng lại thành một project After Effects để bạn mở ra, bóc tách và luyện tập.
+
+*Hình động ở đầu trang: một cảnh dài 4,8 giây trong video của chính tác giả, dựng lại bằng skill này.
+Chữ, đường kẻ và mọi chuyển động được dựng lại thành layer chỉnh sửa được. Nền, ba avatar và thẻ trắng
+là ảnh tĩnh cắt từ video mẫu, còn hiệu ứng mờ nhẹ khi hiện và ẩn thì chưa dựng lại.*
 
 ## Bạn cần gì
 
