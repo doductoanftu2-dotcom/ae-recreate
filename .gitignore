@@ -1,0 +1,18 @@
+# Never commit reference videos, their frames or After Effects projects: they are other people's footage.
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.aep
+*.aepx
+frames/
+source/
+check/
+Adobe After Effects Auto-Save/
+
+# local clutter
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,32 @@
+{
+  "id": "example",
+  "comp": "RECREATE example",
+  "size": [720, 1280], "fps": 30, "F0": 100, "F1": 159,
+  "speech": "made-up scene, not from any real video: a title reveals letter by letter, gets underlined, a caption swaps",
+  "open_questions": ["fonts are stand-ins [Q]"],
+  "cam": [[100, 108], [104, 105], [108, 103], [112, 101.5], [116, 100.5], [120, 100]],
+  "titles": [
+    {"name": "TEXT hello", "text": "HELLO", "font": "Arial-Black", "size": 60, "color": [0.98, 0.93, 0.12],
+     "cx": 360, "cy": 420, "w": 300, "h": 60, "in": 104, "basedOn": 1,
+     "start": [[104, 20], [107, 40], [110, 60], [113, 80], [116, 100]],
+     "dimStart": [[104, 0], [106, 20], [109, 40], [112, 60], [115, 80], [118, 100]], "dimColor": [0.58, 0.59, 0.24],
+     "fl": {"cx": "M", "w": "M", "start": "M", "dimStart": "I"}},
+    {"name": "TEXT small", "text": "say it in steps", "font": "ArialMT", "size": 40,
+     "cx": 360, "cy": 350, "w": 240, "in": 100, "dy": [[100, 40], [103, 12], [106, 0]], "opacity": [[100, 0], [104, 100]]}
+  ],
+  "strokes": [
+    {"name": "SCRIBBLE underline", "width": 8, "color": [1, 1, 1], "in": 118, "hold": true,
+     "paths": [[[215, 470], [300, 464], [400, 472], [505, 466]]],
+     "end": [[118, 0], [120, 20], [123, 45], [126, 70], [129, 100]]}
+  ],
+  "captions": [
+    {"name": "CAPTION", "font": "ArialMT", "size": 34, "pos": [360, 1000], "out": 158,
+     "k": [[102, "one caption"], [125, "then the next"]], "box": {"h": 56, "pad": 28, "cy": 989}}
+  ],
+  "solids": [
+    {"name": "BACKDROP", "color": [0.12, 0.14, 0.2]},
+    {"name": "FLASH", "color": [1, 1, 1], "opacity": [[100, 0], [156, 0], [158, 60], [159, 100]]}
+  ],
+  "order": ["FLASH", "CAPTION", "CAPTION box", "TEXT small", "TEXT hello", "SCRIBBLE underline", "BACKDROP"],
+  "check": [100, 105, 111, 119, 124, 130, 159]
+}
