@@ -10,7 +10,7 @@ keyframe, and rebuilds it as an After Effects project you can open, take apart a
 *A screen recording of After Effects, not a mock-up. Two scripts written by Claude build 59 layers in
 an empty project, then the original plays next to the rebuild. Reference video: "Day 45 of becoming
 the best video editor on X" by MD Jihan, rebuilt for study.*
-[Watch the full 50-second case study](docs/case-study-day45.mp4).
+[Watch the full 50-second case study](docs/case-study-day45.mp4), or [see the post on X](https://x.com/ToanLetiphu/status/2129062221921828875).
 
 ## Case study: a 39-second creator video
 
@@ -97,7 +97,7 @@ rồi dựng lại thành một project After Effects để bạn mở ra, bóc 
 *Hình động ở đầu trang là quay màn hình After Effects thật, không phải hình minh hoạ. Hai script do
 Claude viết dựng 59 layer trong một project trống, sau đó video gốc phát cạnh bản dựng lại. Video mẫu:
 "Day 45 of becoming the best video editor on X" của MD Jihan, dựng lại để học.*
-[Xem video case study đầy đủ, 50 giây](docs/case-study-day45.mp4).
+[Xem video case study đầy đủ, 50 giây](docs/case-study-day45.mp4), hoặc [xem bài đăng trên X](https://x.com/ToanLetiphu/status/2129062221921828875).
 
 ## Case study: một video 39 giây của một creator
 
