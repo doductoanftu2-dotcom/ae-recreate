@@ -9,6 +9,8 @@ frames/
 source/
 check/
 Adobe After Effects Auto-Save/
+# The one exception: the author's case study recording, which credits the reference creator (see README).
+!docs/case-study-day45.mp4
 
 # local clutter
 .DS_Store

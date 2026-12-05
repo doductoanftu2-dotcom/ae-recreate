@@ -5,6 +5,28 @@
 Give Claude a short video you admire. Claude measures it frame by frame, writes down every layer and
 keyframe, and rebuilds it as an After Effects project you can open, take apart and practise on.
 
+![After Effects building a comp from a script, the hook playing back, then the original next to the rebuild.](docs/case-study.gif)
+
+*A screen recording of After Effects, not a mock-up. Two scripts written by Claude build 59 layers in
+an empty project, then the original plays next to the rebuild. Reference video: "Day 45 of becoming
+the best video editor on X" by MD Jihan, rebuilt for study.*
+[Watch the full 50-second case study](docs/case-study-day45.mp4).
+
+## Case study: a 39-second creator video
+
+- **Reference:** a 39-second vertical video by MD Jihan: a toggle-switch hook, then a Claude chat
+  panel with typed text, icons and word-by-word captions.
+- **Rebuild:** two comps. The hook has 11 layers. Part 2 has 48 layers and 85 timed caption words.
+- **What the recording shows:** the two build scripts running in real time in a new project (a few
+  seconds for the hook, about half a minute for part 2), the keyframes on the layers, playback
+  inside After Effects, and the original beside the rendered rebuild, frame for frame.
+- **What it does not show:** the measuring and script writing, which Claude did beforehand over
+  several sessions. Only running the finished scripts is fast.
+- **What is not rebuilt:** the speaker is a still image cut from the reference, and the result is
+  close but not pixel perfect. The panel background is slightly greener than the original.
+
+## A second example
+
 ![Left: the reference video. Right: the same scene rebuilt in After Effects.](docs/demo.gif)
 
 *One 4.8-second scene of the author's own video, rebuilt with this skill. Text, lines and all motion
@@ -59,7 +81,9 @@ practice copy with the keyframes removed, and grades your keyframes when you are
 
 ## License and names
 
-MIT license, see `LICENSE`. This is an independent project. It is not affiliated with, endorsed by
+MIT license, see `LICENSE`. The license covers the code and documents. It does not cover the footage
+of MD Jihan's video that appears in `docs/case-study.gif` and `docs/case-study-day45.mp4`: that
+video belongs to him and is shown here for study and comparison only. This is an independent project. It is not affiliated with, endorsed by
 or sponsored by Adobe or Anthropic. After Effects is a trademark of Adobe. Claude is a trademark of
 Anthropic.
 
@@ -70,9 +94,29 @@ Anthropic.
 Bạn đưa cho Claude một video ngắn mà bạn thích. Claude đo từng frame, ghi lại mọi layer và keyframe,
 rồi dựng lại thành một project After Effects để bạn mở ra, bóc tách và luyện tập.
 
-*Hình động ở đầu trang: một cảnh dài 4,8 giây trong video của chính tác giả, dựng lại bằng skill này.
-Chữ, đường kẻ và mọi chuyển động được dựng lại thành layer chỉnh sửa được. Nền, ba avatar và thẻ trắng
-là ảnh tĩnh cắt từ video mẫu, còn hiệu ứng mờ nhẹ khi hiện và ẩn thì chưa dựng lại.*
+*Hình động ở đầu trang là quay màn hình After Effects thật, không phải hình minh hoạ. Hai script do
+Claude viết dựng 59 layer trong một project trống, sau đó video gốc phát cạnh bản dựng lại. Video mẫu:
+"Day 45 of becoming the best video editor on X" của MD Jihan, dựng lại để học.*
+[Xem video case study đầy đủ, 50 giây](docs/case-study-day45.mp4).
+
+## Case study: một video 39 giây của một creator
+
+- **Video mẫu:** video dọc 39 giây của MD Jihan: phần hook có công tắc bật tắt, sau đó là khung chat
+  Claude với chữ gõ dần, icon và phụ đề hiện từng chữ.
+- **Bản dựng lại:** hai comp. Hook có 11 layer. Phần 2 có 48 layer và 85 chữ phụ đề có giờ riêng.
+- **Video quay cho thấy gì:** hai script dựng chạy ở tốc độ thật trong một project mới (vài giây cho
+  hook, khoảng nửa phút cho phần 2), keyframe trên các layer, phát thử trong After Effects, và video
+  gốc đặt cạnh bản dựng lại đã xuất, khớp từng frame.
+- **Video quay không cho thấy gì:** phần đo và viết script, Claude đã làm trước đó qua nhiều buổi.
+  Chỉ có bước chạy script đã viết xong là nhanh.
+- **Phần chưa dựng lại:** người nói là ảnh tĩnh cắt từ video mẫu, và kết quả gần giống chứ không khớp
+  từng pixel. Nền khung chat hơi ngả xanh hơn bản gốc.
+
+## Ví dụ thứ hai
+
+*Hình động thứ hai ở phần tiếng Anh: một cảnh dài 4,8 giây trong video của chính tác giả, dựng lại
+bằng skill này. Chữ, đường kẻ và mọi chuyển động được dựng lại thành layer chỉnh sửa được. Nền, ba
+avatar và thẻ trắng là ảnh tĩnh cắt từ video mẫu, còn hiệu ứng mờ nhẹ khi hiện và ẩn thì chưa dựng lại.*
 
 ## Bạn cần gì
 
@@ -122,6 +166,8 @@ xoá hết keyframe, rồi chấm keyframe của bạn khi bạn làm xong.
 
 ## Giấy phép và tên thương hiệu
 
-Giấy phép MIT, xem file `LICENSE`. Đây là dự án độc lập, không liên kết với Adobe hay Anthropic và
+Giấy phép MIT, xem file `LICENSE`. Giấy phép này áp dụng cho code và tài liệu. Nó không áp dụng cho
+hình ảnh từ video của MD Jihan xuất hiện trong `docs/case-study.gif` và `docs/case-study-day45.mp4`:
+video đó thuộc về anh ấy và chỉ được dùng ở đây để học và so sánh. Đây là dự án độc lập, không liên kết với Adobe hay Anthropic và
 không được hai công ty này bảo trợ. After Effects là thương hiệu của Adobe. Claude là thương hiệu
 của Anthropic.
